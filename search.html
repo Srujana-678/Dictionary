@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dictionary Management</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="search-container">
+
+<h1>Dictionary Management</h1>
+
+<p>Search for your word</p>
+
+<input
+type="text"
+id="word"
+placeholder="Enter a word...">
+
+<div class="options">
+
+    <label class="option-box">
+
+        <input type="radio"
+               name="choice"
+               value="synonym"
+               checked>
+
+        <span>Get Synonym</span>
+
+    </label>
+
+    <label class="option-box">
+
+        <input type="radio"
+               name="choice"
+               value="antonym">
+
+        <span>Get Antonym</span>
+
+    </label>
+
+</div>
+
+<div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
